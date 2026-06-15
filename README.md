@@ -1,6 +1,6 @@
 # Comparación entre Programación Tradicional y Programación Orientada a Objetos
 
-**Nombre del estudiante:** [Tu Nombre Completo]  
+**Nombre del estudiante:** Madelien Yanina Chila  
 **Asignatura:** Programación Orientada a Objetos  
 **Semana:** 3
 
@@ -35,5 +35,3 @@ python tradicional.py
 cd programacion_poo
 python main.py
 ```
-
-¡Gracias por revisar!
